@@ -1,0 +1,4 @@
+resnet+CrossEntropy	MAE: 49.61
+yolov5+resnet18+MSE	MAE: 28.73
+yolov5+resnet18+Huber	MAE: 29.77
+yolov5+dense121+Huber	MAE: 28.89
